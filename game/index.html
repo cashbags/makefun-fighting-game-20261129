@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WOK CLASH — 4 chefs, 3 stages, 12 moves, 9 combos, best-of-3 duels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #160f1e;
+    color: #f2e6c9;
+    font-family: system-ui, sans-serif;
+  }
+  main {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 16px;
+    text-align: center;
+  }
+  h1 { margin: 4px 0 2px; font-size: 28px; color: #ffb347; letter-spacing: 2px; }
+  p.sub { margin: 0 0 12px; color: rgba(255,255,255,0.65); font-size: 14px; }
+  canvas {
+    display: block;
+    width: 1280px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    background: #1b2a4a;
+    border: 2px solid #3a2a4a;
+    border-radius: 8px;
+  }
+  .keys {
+    margin-top: 12px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+  }
+  .keys b { color: #f2e6c9; }
+</style>
+</head>
+<body>
+<main>
+  <h1>WOK CLASH</h1>
+  <p class="sub">4 chefs · 3 stages · 12 moves · 9 combos · best-of-3 duels on a night-market pier</p>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="keys">
+    <b>Player 1:</b> A / D move · W jump · S block · F light · G heavy · H special (50 meter)<br>
+    <b>Player 2:</b> ← / → move · ↑ jump · ↓ block · , light · . heavy · / special (50 meter)<br>
+    Land hits to fill meter. Chain light → heavy → special in order to fire a named combo.
+  </div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
